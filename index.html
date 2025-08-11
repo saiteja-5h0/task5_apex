@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OffersMart - Indian E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Offers<span>Mart</span></a>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Offers</a></li>
+                <li>
+                    <a href="#" class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>Welcome to OffersMart</h1>
+        <p>Discover amazing deals on authentic Indian products</p>
+    </section>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" class="search-input" id="search-input" placeholder="Search for products...">
+        <button class="search-button" id="search-button"><i class="fas fa-search"></i> Search</button>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="category-filters">
+        <button class="category-btn" data-category="all">All</button>
+        <button class="category-btn" data-category="clothing">Clothing</button>
+        <button class="category-btn" data-category="home">Home & Kitchen</button>
+        <button class="category-btn" data-category="beauty">Beauty</button>
+        <button class="category-btn" data-category="food">Food & Spices</button>
+    </div>
+
+    <!-- Products -->
+    <div class="main">
+        <div class="products" id="products-container"></div>
+
+        <div class="not-found" id="not-found" style="display: none;">
+            <h2>Product not found in our store</h2>
+            <p>Would you like to search for it on Google?</p>
+            <button class="google-search-button" id="google-search-button">Search on Google</button>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total">Total: ₹<span id="cart-total">0</span></div>
+        <button class="checkout-button" id="checkout-button">Proceed to Checkout</button>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="payment-modal" id="payment-modal">
+        <div class="payment-container">
+            <div class="payment-header">
+                <h2>Payment Options</h2>
+                <p>Choose your preferred payment method</p>
+            </div>
+            <div class="payment-options">
+                <div class="payment-option" data-payment="phonepe">
+                    <img src="https://static.vecteezy.com/system/resources/previews/049/116/753/non_2x/phonepe-app-icon-transparent-background-free-png.png" alt="PhonePe" class="payment-icon">
+                    <span>PhonePe</span>
+                </div>
+                <div class="payment-option" data-payment="gpay">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6124/6124998.png" alt="Google Pay" class="payment-icon">
+                    <span>Google Pay</span>
+                </div>
+                <div class="payment-option" data-payment="paytm">
+                    <img src="https://www.citypng.com/public/uploads/preview/paytm-circle-logo-hd-png-701751694706614zmho56voff.png" alt="Paytm" class="payment-icon">
+                    <span>Paytm</span>
+                </div>
+            </div>
+            <input type="text" class="upi-input" id="upi-input" placeholder="Enter your UPI ID (e.g. name@upi)">
+            <button class="pay-button" id="pay-button">Pay Now</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 OffersMart. All rights reserved. M Saiteja</p>
+        <p>Follow us on:
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </p>
+    </footer>
+
+    <script src="backend.js"></script>
+</body>
+</html>
